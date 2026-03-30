@@ -60,7 +60,7 @@ I am currently a PhD student at [HKUST(GZ)](https://www.hkust-gz.edu.cn/), under
 
 # Education
 
-* M.S./PhD in [HKUST(GZ)](https://www.hkust-gz.edu.cn/), 2023-now
+* M.S./PhD candidate in [HKUST(GZ)](https://www.hkust-gz.edu.cn/), 2023-now
 * B.S. in [SCUT](https://www.scut.edu.cn/en/), 2015-2019
 
 # Publications
